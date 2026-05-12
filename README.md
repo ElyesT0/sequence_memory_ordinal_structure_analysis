@@ -3,7 +3,7 @@
 Analysis code accompanying the manuscript:
 
 > **An ordinal Language of Thought supports human memory for regular sequences**  
-> Elyès Tabbane et al.
+> Elyès Tabbane, Santiago Figueira, Lucas Benjamin, Stanislas Dehaene, Fosca Al Roumi
 
 This repository contains all code necessary to reproduce the statistical analyses and figures reported in the paper. The study investigates how the ordinal structure of sequences affects their encoding in short-term memory, across two behavioral experiments and using multiple sequence complexity measures.
 
